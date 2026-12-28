@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Lights On</title>
+<meta name="claude:search" content="Website concept for Invelian about what runs at night. A Cairo apartment block goes dark as you scroll until the only lit windows are the things you pay for in Azure. Switch off the ones nobody uses and the meter slows down. Includes a week of staging hours, sample night alerts and a guided chat and map demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rakkas&family=Work+Sans:wght@400..700&family=Noto+Kufi+Arabic:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<header class="top">
+  <a class="logo" href="#top"><svg viewBox="0 0 30 34" width="30" height="34" aria-hidden="true"><path d="M1 1h28v32H1z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 6h8v10H5z" fill="#eaffb0"/><path d="M17 6h8v10h-8zM5 20h8v10H5zM17 20h8v10h-8z" fill="none" stroke="currentColor" stroke-width="1.500"/></svg>Invelian</a>
+  <nav><a href="#week">Staging’s week</a><a href="#wake">Alerts</a><a href="#demo">Demo</a><a href="#status">What works</a></nav>
+</header>
+
+<main id="top">
+<section class="block" id="block">
+  <canvas id="city" role="img" aria-label="A brick apartment block in Cairo at night. Each of eleven signed windows is one Azure item."></canvas>
+  <div class="meter" id="meter">
+    <div class="case" aria-hidden="true"><div class="drum" id="drum"></div><div class="slot"><i id="disc"></i></div></div>
+    <p><b id="clock"></b><span id="spent"></span></p>
+  </div>
+  <div class="ch"><div>
+    <h1>Somebody left the lights on.</h1>
+    <p>Your team goes home at night. Your servers stay up. Invelian shows you what’s running for nobody, and what every hour of it costs.</p>
+    <p class="cta"><a class="btn" href="#demo">Try the demo</a><a href="#week">See staging’s week</a></p>
+  </div></div>
+  <div class="ch"><div>
+    <h2>Half past midnight. People are going to bed.</h2>
+    <p>The windows with signs belong to Nawwara, a fictional online grocery in Cairo. Each one is something it pays for in Azure.</p>
+  </div></div>
+  <div class="ch"><div>
+    <h2>At 3 a.m., the only lights on are yours.</h2>
+    <p>Seven of the eleven have a reason. People order groceries late, so the shop, its database and everything around them stay up.</p>
+  </div></div>
+  <div class="ch"><div>
+    <h2>Four are on for nobody.</h2>
+    <p>Try the switches. Invelian only reads, so for real you’d do this in Azure.</p>
+    <div id="switches"></div>
+    <p class="sum" id="sum" role="status"></p>
+  </div></div>
+</section>
+
+<section class="week" id="week">
+  <div class="head"><h2>Staging runs 168 hours a week. Your team tests for 60.</h2><p>One row for each day, one window for each hour. Nobody works on Friday or Saturday, but the server does.</p></div>
+  <div class="switch" role="group" aria-label="Staging schedule"><button type="button" data-w="all" aria-pressed="true">On all week</button><button type="button" data-w="day" aria-pressed="false">On when you’re testing</button></div>
+  <div id="grid"></div>
+  <p class="price" id="cost" role="status"></p>
+</section>
+
+<section class="wake" id="wake">
+  <div class="wtext">
+    <h2>It wakes you when customers can’t order.</h2>
+    <p>Everything else can wait for breakfast.</p>
+    <table>
+      <thead><tr><th scope="col">Now, at any hour</th><th scope="col">At 9 a.m.</th></tr></thead>
+      <tbody>
+        <tr><td>The shop is down</td><td>Yesterday cost more than usual</td></tr>
+        <tr><td>Orders are failing</td><td>A disk has lost its server</td></tr>
+        <tr><td>The database is nearly full</td><td>A certificate expires in 20 days</td></tr>
+      </tbody>
+    </table>
+    <p class="fine">Alerts on WhatsApp and Slack are planned. These messages are samples.</p>
+  </div>
+  <div class="phone">
+    <p class="t">Thursday 21:43</p>
+    <div class="msg"><b>The orders API keeps restarting.</b><p>It ran out of memory one minute after release 7b19d04. Some orders may be failing.</p><p>The version before it was healthy. Do you want the steps to bring it back?</p></div>
+    <div class="msg ar" lang="ar" dir="rtl"><b>واجهة الطلبات تعيد التشغيل باستمرار.</b><p>نفدت الذاكرة بعد دقيقة من الإصدار <bdi>7b19d04</bdi>. قد تفشل بعض الطلبات.</p></div>
+    <p class="t">21:52</p>
+    <div class="msg"><b>It’s healthy again.</b><p>The previous version is back. Orders were at risk for eleven minutes.</p></div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <h2>Ask who’s still up.</h2>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><span class="lamp" aria-hidden="true"></span>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side"><p class="where"><strong>Nawwara Production</strong><span>Sample data. Read only.</span></p><div data-map class="map"></div></div>
+  </div>
+</section>
+
+<section class="status" id="status">
+  <h2>Which floors are finished.</h2>
+  <div id="floors"></div>
+</section>
+
+<section class="end">
+  <h2>Find out what’s still on tonight.</h2>
+  <p>Connect one Azure subscription. Invelian gets two read-only roles, lists every item and shows what each one cost over the last 30 days.</p>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#week">Staging’s week</a><a href="#wake">Alerts</a><a href="#demo">Demo</a><a href="../../index.html">All studies</a></nav><button data-pause type="button"></button></footer>
+<script src="scenario.js"></script>
+<script src="city.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

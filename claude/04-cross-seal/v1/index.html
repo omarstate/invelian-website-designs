@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Cross Seal</title>
+<meta name="claude:search" content="Website concept for Invelian about approving cloud changes. Three form sheets in white, yellow and pink are stamped across their edges with one violet seal. Change a sheet and the seal no longer lines up. Includes a guided chat and map demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@600..900&family=Sofia+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<header class="top">
+  <a class="logo" href="#top"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="20" cy="20" r="17.500" stroke-width="3"/><circle cx="20" cy="20" r="11.500" stroke-width="1.500"/></g><path d="M15 0v40M27 0v40" stroke="var(--felt)" stroke-width="2.500"/></svg>Invelian</a>
+  <nav><a href="#sheets">The plan</a><a href="#change">The seal</a><a href="#demo">Demo</a><a href="#status">What works</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="copy">
+    <h1>Nothing changes without your stamp.</h1>
+    <p>You push new code. Invelian writes down what it would change in Azure, what it would cost and what it needs to touch. Then it waits for you.</p>
+    <p class="cta"><button class="btn" id="press" type="button">Stamp plan 31</button><a href="#sheets">Read it first</a></p>
+    <p class="hint" id="hero-note" role="status">This part isn’t built yet. Today Invelian only reads.</p>
+  </div>
+  <div class="desk" id="desk"><div class="stack" id="hero-stack" aria-hidden="true"></div></div>
+</section>
+
+<section class="sheets" id="sheets">
+  <div class="head"><h2>Three sheets, one seal.</h2><p>The seal lands across all three edges at once, so each sheet carries a piece of it. This is an old way to stop someone swapping a page after you’ve signed.</p></div>
+  <div class="stack fan" id="fan"></div>
+</section>
+
+<section class="change" id="change">
+  <div class="ctext">
+    <h2>Change one sheet and the seal breaks.</h2>
+    <p>Your approval covers this exact plan. Invelian checks again just before it starts, and if anything is different, it stops.</p>
+    <div class="tries" role="group" aria-label="Change the plan">
+      <button type="button" data-try="two">Run two email workers</button>
+      <button type="button" data-try="drift">Someone edits the API in Azure</button>
+      <button type="button" data-try="wide">Let it touch staging too</button>
+    </div>
+    <p class="verdict" id="verdict" role="status"></p>
+    <button class="btn" id="again" type="button" hidden></button>
+  </div>
+  <div class="desk"><div class="stack" id="try-stack" aria-hidden="true"></div></div>
+</section>
+
+<section class="slip" id="slip">
+  <div class="head"><h2>The AI suggests. Rules check. A person decides.</h2><p>One release at Nawwara, a fictional online grocery in Cairo, from the push to the health check.</p></div>
+  <table>
+    <thead><tr><th scope="col">Time</th><th scope="col">What happens</th><th scope="col">Who does it</th></tr></thead>
+    <tbody id="steps"></tbody>
+  </table>
+</section>
+
+<section class="demo" id="demo">
+  <h2>Ask about the plan before you sign it.</h2>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="20" cy="20" r="17.500" stroke-width="3"/><circle cx="20" cy="20" r="11.500" stroke-width="1.500"/></g></svg>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side"><p class="where"><strong>Nawwara Production</strong><span>Sample data. Nothing is deployed.</span></p><div data-map class="map"></div></div>
+  </div>
+</section>
+
+<section class="limits">
+  <h2>A stamp isn’t a blank cheque.</h2>
+  <ul>
+    <li><b>24 hours</b><span>An approval runs out if nobody uses it.</span></li>
+    <li><b>One group</b><span>Invelian can only write in the resource group on the pink sheet, and only for an hour.</span></li>
+    <li><b>Deletes</b><span>If a plan deletes anything, a stamp isn’t enough. You also type the item’s name.</span></li>
+    <li><b>The last version</b><span>If the health check fails, Invelian stops and shows you how to bring back the version that worked.</span></li>
+  </ul>
+</section>
+
+<section class="status" id="status">
+  <h2>What’s been stamped so far.</h2>
+  <div id="status-list"></div>
+</section>
+
+<section class="end">
+  <div class="box"><p>Your stamp goes here.</p></div>
+  <div><h2>Start with read-only.</h2><p>Connect a subscription and see what you’re paying for. Reader and Cost Management Reader can’t change anything, with or without a stamp.</p><button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p></div>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#sheets">The plan</a><a href="#change">The seal</a><a href="#demo">Demo</a><a href="../../index.html">All studies</a></nav><button data-pause type="button"></button></footer>
+<script src="scenario.js"></script>
+<script src="stamp.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

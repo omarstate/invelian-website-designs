@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Red Sea</title>
+<meta name="claude:search" content="Website concept for Invelian, a read-only Azure cost assistant. A manta ray glides over sunlit water, reads eleven sample items as you scroll, stops at the depth its access allows, then becomes the agent in a guided chat and map demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ysabeau:wght@300..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<canvas id="sea" aria-hidden="true"></canvas><canvas id="ray" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="logo" href="#top"><svg class="rayglyph" viewBox="-100 -84 200 200" width="38" height="38" aria-hidden="true"><path fill="currentColor"/></svg>Invelian</a>
+  <nav><a href="#pass">What it sees</a><a href="#deep">How deep</a><a href="#demo">Demo</a><a href="#status">What works</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <h1>Looks over everything.<br>Touches nothing.</h1>
+  <div class="say">
+    <p>Invelian passes over your Azure subscription, reads what each item costs, and marks the ones nobody uses.</p>
+    <p class="cta"><a class="btn" href="#demo">Try the demo</a><a href="#deep">What it can read</a></p>
+  </div>
+</section>
+
+<section class="pass" id="pass">
+  <div class="stick">
+    <div class="note"><h2>One pass, eleven items.</h2><p>This is Nawwara, a fictional online grocery in Cairo. Yellow marks what looks unused.</p></div>
+    <ul id="bed"></ul>
+    <dl id="tally"><div><dt>Items read</dt><dd id="t-n">0 of 11</dd></div><div><dt>Cost a month</dt><dd id="t-c">EGP 0</dd></div><div class="y"><dt>Looks unused</dt><dd id="t-w">EGP 0</dd></div></dl>
+  </div>
+</section>
+
+<section class="deep" id="deep">
+  <h2>It goes this deep, and no deeper.</h2>
+  <ol class="levels">
+    <li><h3>What exists</h3><p>The name, type, group, location and tags of every item.</p></li>
+    <li><h3>What’s connected</h3><p>Whether each disk and public IP is attached to something, and when each snapshot was taken.</p></li>
+    <li><h3>What it costs</h3><p>The cost of each item over the last 30 days.</p></li>
+  </ol>
+  <p class="line"><span>Read-only access ends here</span></p>
+  <div class="below">
+    <ul><li>The photos in Product photos</li><li>The orders in the Orders database</li><li>Passwords, keys and secrets</li></ul>
+    <p>Azure enforces this line, not Invelian. The two roles you give it, <strong>Reader</strong> and <strong>Cost Management Reader</strong>, don’t include opening any of these. Take the roles away in Azure and it can’t see anything at all.</p>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <h2>Then ask about what it found.</h2>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><svg class="rayglyph" viewBox="-100 -84 200 200" width="36" height="36" aria-hidden="true"><path fill="currentColor"/></svg>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side">
+      <p class="where"><strong>Nawwara Production</strong> on Azure<small>Sample data. Read only.</small></p>
+      <div data-map class="map"><div data-agent class="agent"><svg class="rayglyph" viewBox="-104 -64 208 188" width="84" height="76" aria-hidden="true"><path fill="currentColor"/></svg></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="access day" id="access">
+  <h2>One day at Nawwara.</h2>
+  <ol>
+    <li><time>08:00</time><p><b>Salma opens Invelian.</b> It reads all eleven items and their costs again, and flags the same three that look unused.</p><small>Works today</small></li>
+    <li><time>11:20</time><p><b>She asks why December went up.</b> It answers in Arabic: the cart cache is new, at EGP 780 a month. The answer shows its source and dates.</p><small>Next</small></li>
+    <li><time>21:41</time><p><b>The orders API runs out of memory.</b> Invelian sends one WhatsApp message with the time, the likely cause and the release that came just before.</p><small>After that</small></li>
+    <li><time>21:52</time><p><b>The API is healthy again.</b> It tells her that too, so nobody has to keep checking.</p><small>After that</small></li>
+  </ol>
+  <p class="none"><span>Changes Invelian made in Azure that day</span><b>None</b></p>
+</section>
+
+<section class="status" id="status">
+  <h2>What’s near the surface, and what’s still far down.</h2>
+  <div id="status-list"></div>
+</section>
+
+<section class="end">
+  <h2>Let it take a look.</h2>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button>
+  <p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#pass">What it sees</a><a href="#deep">How deep</a><a href="#demo">Demo</a><a href="#status">What works</a><a href="../../index.html">All studies</a></nav></footer>
+<button data-pause class="pause" type="button"></button>
+<script src="scenario.js"></script>
+<script src="sea.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

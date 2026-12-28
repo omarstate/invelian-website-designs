@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Nilometer</title>
+<meta name="claude:search" content="Website concept for Invelian about startup credits. A cutaway of a stone well based on the Nilometer in Cairo. The water is the credit you have left, and it falls month by month as you scroll. Choices move the date it runs dry. Includes a cost canal diagram and a guided chat and map demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rokkitt:wght@300..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<header class="top">
+  <a class="logo" href="#top"><svg viewBox="0 0 34 34" width="34" height="34" aria-hidden="true"><path d="M1 1h7v32H1zM26 1h7v32h-7z" fill="var(--cut)"/><path d="M8 18h18v15H8z" fill="var(--nile)"/><path d="M14 1h6v32h-6z" fill="#fff" stroke="currentColor" stroke-width="1.500"/><path d="M14 9h6M14 17h6M14 25h6" stroke="currentColor" stroke-width="1.500"/></svg>Invelian</a>
+  <nav><a href="#choices">Choices</a><a href="#canals">Where it goes</a><a href="#demo">Demo</a><a href="#status">What works</a></nav>
+</header>
+
+<main id="top">
+<section class="well" id="well" aria-label="Your credits, month by month">
+  <div class="shaft"><canvas id="water" aria-hidden="true"></canvas></div>
+  <div class="hero">
+    <h1>Know when your credits run dry.</h1>
+    <p>Cloud credits hide your real bill until the day they’re gone. Invelian reads what your Azure costs each month and works out the date.</p>
+    <p class="cta"><a class="btn" href="#demo">Ask the demo</a><a href="#choices">Move the date</a></p>
+  </div>
+  <div id="stops"></div>
+  <div class="gauge" id="gauge">
+    <p class="now"><b id="left"></b><span id="when"></span></p>
+    <div class="taps" role="group" aria-label="Try a choice">
+      <button type="button" data-tap="clean">Remove the unused items</button>
+      <button type="button" data-tap="night">Turn staging off at night</button>
+      <button type="button" data-tap="release">Approve the email release</button>
+    </div>
+    <p class="dry" role="status" id="dry"></p>
+  </div>
+</section>
+
+<section class="bed" id="bed">
+  <h2 id="bed-h"></h2>
+  <p id="bed-p"></p>
+</section>
+
+<section class="choices" id="choices">
+  <div class="head"><h2>Your choices move the date.</h2><p>Four ways the same EGP&nbsp;28,020 could go. The credits expire on 30 June, so anything left after that is lost.</p></div>
+  <div id="runs"></div>
+</section>
+
+<section class="canals" id="canals">
+  <div class="head"><h2>Where a month of credit goes.</h2><p>Every channel is as wide as its cost. This is Nawwara, a fictional online grocery in Cairo.</p></div>
+  <div id="flow"></div>
+</section>
+
+<section class="demo" id="demo">
+  <h2>Ask before it’s too low.</h2>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><span class="tube" aria-hidden="true"><i></i></span>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side"><p class="where"><strong>Nawwara Production</strong><span>Sample data. Read only.</span></p><div data-map class="map"></div></div>
+  </div>
+</section>
+
+<section class="sure" id="sure">
+  <h2>How far to trust the date.</h2>
+  <dl>
+    <div><dt>The balance</dt><dd>You type it in and confirm it. Invelian’s two read-only roles don’t show it.</dd></div>
+    <div><dt>The monthly cost</dt><dd>Read from Azure, for the last 30 days. Every answer shows when it was read.</dd></div>
+    <div><dt>The expiry</dt><dd>Set by Microsoft. Using less than you have doesn’t extend it.</dd></div>
+    <div><dt>What it can’t know</dt><dd>A busy Ramadan, a new hire, a price change. The date moves when your costs do.</dd></div>
+  </dl>
+  <p class="old">The first Nilometer in Cairo was finished in 861. Officials read the height of the river on a marked column, then used it to set that year’s taxes. A number on a stone, checked every day, told people what the year would cost.</p>
+</section>
+
+<section class="status" id="status">
+  <h2>What’s flowing, and what’s still being dug.</h2>
+  <div id="status-list"></div>
+</section>
+
+<section class="end">
+  <h2>Look at your level today.</h2>
+  <p>Connect one Azure subscription with read-only access. You’ll see each item and what it cost over the last 30 days. The credit forecast comes later.</p>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#choices">Choices</a><a href="#canals">Where it goes</a><a href="#demo">Demo</a><a href="../../index.html">All studies</a></nav><button data-pause type="button"></button></footer>
+<script src="scenario.js"></script>
+<script src="well.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Refraction</title>
+<meta name="claude:search" content="Website concept for Invelian, a read-only Azure cost assistant. A glass prism splits one cloud bill into six bands drawn to scale. Includes a sample bill table, a guided chat and map demo, and an access summary.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght,SHRP@200..600,0..100&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+
+<header class="top">
+  <a class="logo" href="#top"><svg viewBox="0 0 20 32" width="17" height="27" aria-hidden="true"><path d="M10 0 20 13v3L10 32 0 16v-3z" fill="currentColor" opacity=".35"/><path d="M10 0 13 14 10 32 5 14z" fill="currentColor"/></svg>Invelian</a>
+  <nav><a href="#bill">The bill</a><a href="#demo">Demo</a><a href="#access">Access</a></nav>
+  <a class="btn small" href="#demo">Try the demo</a>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Introduction">
+  <svg id="light" aria-hidden="true"></svg>
+  <canvas id="prism" aria-hidden="true"></canvas>
+  <div class="copy">
+    <h1>Split the bill.</h1>
+    <p>Your cloud bill arrives as one number. Invelian reads your Azure subscription and separates it into every item you pay for, including the ones nobody uses.</p>
+    <a class="btn" href="#demo">Try the demo</a>
+  </div>
+  <p class="beam-label"><strong>EGP 2,965</strong> a month, one bill</p>
+  <ul id="bands" aria-label="What the sample bill is made of"></ul>
+  <div class="foot"><span>Sample subscription. Bands are drawn to scale.</span><button data-pause type="button"></button></div>
+</section>
+
+<section class="bill" id="bill">
+  <div class="head">
+    <h2>Three of these six look unused.</h2>
+    <p>The striped items still cost money every month. Two aren’t attached to anything, and one is an old snapshot. Together they come to about <strong>EGP 510 of the EGP 2,965</strong>.</p>
+  </div>
+  <div id="strip" role="group" aria-label="Choose an item"></div>
+  <div class="tablewrap"><table>
+    <thead><tr><th scope="col">Item</th><th scope="col">Resource group</th><th scope="col">What Invelian found</th><th scope="col" class="num">Cost a month</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="head">
+    <h2>Ask it in plain words.</h2>
+    <p>Pick a question, or pick an item on the map. A line of light shows what Invelian is reading.</p>
+  </div>
+  <div class="app" id="app">
+    <div class="bar"><strong>Acme Production</strong><span>Azure</span><small>Sample data. Read only.</small></div>
+    <div class="talk">
+      <p class="who"><svg viewBox="0 0 20 32" width="18" height="29" aria-hidden="true"><path class="f1" d="M10 0 0 13v3l5-2z"/><path class="f2" d="M10 0 5 14l8 0z"/><path class="f3" d="M10 0 20 13v3l-7-2z"/><path class="f4" d="M0 16 10 32 5 14z"/><path class="f5" d="M5 14 10 32l3-18z"/><path class="f6" d="M20 16 10 32l3-18z"/></svg>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div data-map class="map"><svg class="ray" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="" vector-effect="non-scaling-stroke"/></svg></div>
+  </div>
+</section>
+
+<section class="sum">
+  <h2>Every estimate shows its arithmetic.</h2>
+  <div class="eq" role="img" aria-label="128 gigabytes times EGP 1.875 per gigabyte equals EGP 240 a month">
+    <div><b>128</b><span>GB on the backup disk</span></div><i>×</i>
+    <div><b>1.875</b><span>EGP per GB, each month</span></div><i>=</i>
+    <div class="res"><b>240</b><span>EGP a month, read 10 minutes ago</span></div>
+  </div>
+  <div class="cant">
+    <p>Before you remove anything, check three things Invelian can’t see.</p>
+    <ul><li>Who created it, and whether they agree</li><li>Whether another team still needs the data</li><li>Whether you have to keep it for your records</li></ul>
+  </div>
+</section>
+
+<section class="access" id="access">
+  <h2>It can look. It can’t touch.</h2>
+  <p class="lead">You give Invelian two of Azure’s own read-only roles, <strong>Reader</strong> and <strong>Cost Management Reader</strong>. Neither one can create, change or delete anything.</p>
+  <dl>
+    <div><dt>It reads</dt><dd>The name, type, group, location and tags of each item, whether it is attached, and what it cost over the last 30 days.</dd></div>
+    <div><dt>It can’t open</dt><dd>Your files, database contents, passwords, keys or secrets.</dd></div>
+    <div><dt>It keeps</dt><dd>Which subscription you connected. The list and costs are read fresh from Azure each time.</dd></div>
+    <div><dt>To stop it</dt><dd>Remove the two roles in Azure. Access ends straight away.</dd></div>
+  </dl>
+</section>
+
+<section class="end">
+  <h2>See what yours is made of.</h2>
+  <div><button class="btn" data-signin type="button">Sign in with Microsoft</button><a href="#demo">Try the demo first</a><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p></div>
+</section>
+</main>
+<footer><span>Invelian</span><nav><a href="#bill">The bill</a><a href="#demo">Demo</a><a href="#access">Access</a><a href="../../index.html">All studies</a></nav><span>For startups in Egypt without a cloud team</span></footer>
+<script src="scenario.js"></script>
+<script src="prism.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

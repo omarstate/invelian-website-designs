@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian · Design variations</title>
+<style>
+@font-face{font-family:Geist;src:url(data:font/woff2;base64,FONTDATA)}
+*{box-sizing:border-box}body{margin:0;height:270vh;color:#f7faff;background:#030715;font:15px Geist,Arial,sans-serif}
+main{position:fixed;inset:0;overflow:hidden;background:radial-gradient(ellipse at 50% 60%,#0b2250 0%,#050c22 43%,#020510 82%)}
+canvas,#sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+header,nav,.brand,button,.tools,.bar,.agent,.cue{display:flex;align-items:center}
+header{position:relative;margin:auto;width:90%;max-width:1390px;height:clamp(68px,10vh,96px);justify-content:space-between;z-index:4}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;justify-content:center;gap:9px;padding:0;transition:background .2s,color .2s}
+.brand{gap:10px;font-size:24px;letter-spacing:-1px;font-weight:600}
+nav{position:absolute;left:50%;transform:translateX(-50%);gap:36px;font-size:14px;color:#9eaac1}
+nav button:hover,nav .on{color:white}
+.tools{gap:18px}.action{font-size:14px;font-weight:550;padding:11px 18px;background:#f3f7ff;color:#081021;border-radius:24px;box-shadow:0 0 22px #96bfff24}
+.action:hover{background:#bddcff}#pause{border-radius:50%;height:34px;width:34px;color:#cfdaef;border:1px solid #ffffff30}
+#intro{position:absolute;top:15%;width:100%;text-align:center}
+h1{font-size:clamp(52px,min(7.1vw,11vh),118px);letter-spacing:-.066em;line-height:1.08;font-weight:520;margin:0}
+h1 span{background:linear-gradient(107deg,#dbf7ff,#89caff 42%,#668cff 96%);color:transparent;background-clip:text}
+p{line-height:1.55;color:#afbdd6;margin:14px auto 0}
+#intro p{font-size:clamp(16px,1.42vw,23px);letter-spacing:-.02em;max-width:92%}
+.cue{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);font-size:13px;color:#c1cfe5;white-space:nowrap;gap:12px}
+.cue span{border:1px solid #abcfff55;border-radius:20px;width:25px;height:35px;display:grid;place-items:center}
+#app{position:absolute;inset:15% 6% 9%;margin:auto;max-width:1300px;background:#090f20;border:1px solid #273650;border-radius:22px;box-shadow:0 32px 100px #0007;overflow:hidden;display:grid;grid-template-columns:32% 1fr;grid-template-rows:60px 1fr;opacity:0}
+.bar{grid-column:1/-1;gap:13px;padding:0 25px;border-bottom:1px solid #243049;font-weight:500}
+small{font:12px Geist;color:#9cafcb}.bar small{margin-left:auto}.bar i{color:#526383}
+aside{padding:clamp(15px,2vw,34px);border-right:1px solid #243049;overflow:auto}
+.agent{height:50px;padding-left:60px;font-weight:550;font-size:18px;position:relative}
+#dock{position:absolute;left:24px;top:25px}
+#question{background:#18243e;padding:12px 16px;border-radius:16px 16px 3px 16px;margin:4vh 0 22px auto;width:fit-content;color:white}
+aside button{color:#8ecbff;margin:20px 0 0;text-align:left}
+#map{position:relative;background:radial-gradient(#849fcd26 .9px,transparent 1px) center/19px 19px,#060c1b}
+#map>small{position:absolute;left:5%;top:5%;letter-spacing:.08em;text-transform:uppercase}
+.node{position:absolute;translate:-50% -50%;height:66px;width:clamp(130px,13vw,192px);border:1px solid #314562;border-radius:13px;background:#0d182c;flex-direction:column;gap:3px;align-items:start;padding-left:54px;font-size:14px}
+.node:hover,.node.sel{background:#162949;border-color:#60aaff}
+#answer{white-space:pre-line}
+@media(max-width:760px){
+nav{display:none}.brand{font-size:20px}.brand svg{width:28px}.tools{gap:10px}.action{padding:9px 13px;font-size:13px}
+#intro{top:15%}h1{font-size:9.5vw}#intro p{font-size:16px;max-width:320px}
+#app{inset:11% 3% 7%;grid-template-columns:1fr;grid-template-rows:42px 42% 1fr}
+.bar{padding:0 12px;font-size:13px}.bar small{font-size:10px}
+aside{border:0;border-bottom:1px solid #243049;padding:8px 16px;font-size:13px}.agent{font-size:15px}
+#question{display:none}aside p,aside button{margin:5px 0}.node{font-size:11px;width:27vw;height:50px;padding:23px 0 0;align-items:center}.node small,#map>small{display:none}
+}
+@media(max-height:550px){header{height:46px}h1{font-size:8vh}#intro p{margin-top:3px;font-size:13px}.cue{bottom:1%;font-size:11px}.cue span{height:22px}#question{display:none}#app{grid-template-rows:34px 1fr;grid-template-columns:32% 1fr;inset:16% 2% 4%}.node{width:18vw;font-size:10px;padding:22px 0 0;align-items:center;height:45px}.node small,#map>small{display:none}aside{font-size:12px;padding:5px}}
+/*STYLE*/</style>
+<main>
+<canvas id="sky"></canvas>
+<header>
+<button class="brand" onclick="go(0)"><svg width="36" height="36" viewBox="0 0 40 40" fill="none"><path d="M2 25 20 35 38 25" stroke="#487fff" stroke-width="5"/><path d="M2 18 20 28 38 18" stroke="#84c8ff" stroke-width="5"/><path d="M1 11 20 1 39 11 20 21Z" fill="#e1f6ff"/></svg>Invelian</button>
+<nav><button class="on" onclick="go(0)">Overview</button><button onclick="demo(false)">Architecture</button><button onclick="demo(true)">Savings</button></nav>
+<div class="tools"><button id="pause" aria-label="Pause motion">Ⅱ</button><button class="action" id="open">Explore demo <svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+</header>
+<section id="intro"><h1>Your cloud, <span>in focus.</span></h1><p>Map your infrastructure and find wasted spend with an AI cloud agent.</p></section>
+<section id="app" inert>
+<div class="bar">Acme <i>/</i> Production <small>Demo workspace · Sample data</small></div>
+<aside><div class="agent"><div id="dock"></div>Invelian Agent</div><p id="question"></p><p id="answer" aria-live="polite"></p><button id="ask"></button></aside>
+<div id="map"><small>Infrastructure</small></div>
+</section>
+<canvas id="stage"></canvas>
+<button class="cue" id="cue" onclick="demo(false)"><span>↓</span> Scroll to explore</button>
+<div id="mix" aria-label="Design variations">
+<button onclick="choose(0)">Prism</button><button onclick="choose(1)">Manta</button><button onclick="choose(2)">Relay</button><button onclick="choose(3)">Original</button>
+<label>Motif<select aria-label="Animated motif" id="motif"><option>Prism</option><option>Manta</option><option>Gyro</option><option>Core</option></select></label></div></main><script>/*LIB*/</script></html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Idle Disk</title>
+<meta name="claude:search" content="Website concept for Invelian, a read-only Azure cost assistant. One machined metal disk, engraved like a coin with its monthly cost, is followed from found to priced to reviewed. Includes a guided chat and map demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<canvas id="disk" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="logo" href="#top"><i class="coin" aria-hidden="true"></i>Invelian</a>
+  <nav><a href="#follow">How it works</a><a href="#demo">Demo</a><a href="#access">Access</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div>
+    <h1>EGP 240 a month for a disk nobody uses.</h1>
+    <p>Invelian reads your Azure subscription, finds items like this one, and shows what each of them costs. You decide what goes.</p>
+    <a class="btn" href="#demo">Try the demo</a>
+  </div>
+  <p class="foot">Sample disk. Drag to spin it. <button data-pause type="button"></button></p>
+</section>
+
+<section class="follow" id="follow">
+  <div class="stage" aria-hidden="true">
+    <div class="mark m0"><svg viewBox="0 0 120 200" width="120" height="200"><path d="M60 0V150M44 150h32M50 150v14M70 150v14" fill="none" stroke="currentColor" stroke-width="3"/></svg><span>api-01</span></div>
+    <div class="mark m1"><i></i><span>128 GB</span></div>
+    <div class="mark m2"><span>Not deleted. Not moved.</span></div>
+  </div>
+  <ol>
+    <li><h2>Found</h2><p>Invelian lists everything in the subscription and checks what each item is attached to. The API server has a system disk. This disk has nothing.</p><p class="fact"><b>Not attached to any VM</b><span>backup-disk, in the staging group</span></p></li>
+    <li><h2>Priced</h2><p>You pay for the size of a disk, whether or not anything is stored on it. The estimate shows how it was worked out, so you can check it.</p><p class="fact"><b>128 GB × EGP 1.875 = EGP 240</b><span>a month, read 10 minutes ago</span></p></li>
+    <li><h2>Reviewed</h2><p>Invelian can’t know who made the disk or whether you have to keep it. It asks you to check, and it leaves the disk exactly where it is.</p><p class="fact"><b>You remove it, or you keep it</b><span>EGP 240 is a possible saving until you do</span></p></li>
+  </ol>
+</section>
+
+<section class="demo" id="demo">
+  <div class="head"><h2>Ask about the rest of the bill.</h2><p>The disk spins while Invelian is reading and stops when it has an answer.</p></div>
+  <div class="app" id="app">
+    <div class="bar"><strong>Acme Production</strong><span>Azure</span><small>Sample data. Read only.</small></div>
+    <div class="talk">
+      <p class="who"><i class="coin" id="reel"></i>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div data-map class="map"></div>
+  </div>
+</section>
+
+<section class="rules" id="rules">
+  <h2>It looks for three kinds of waste.</h2>
+  <ul id="coins"></ul>
+</section>
+
+<section class="access" id="access">
+  <h2>Read-only, by Azure’s own rules.</h2>
+  <p class="lead">You give Invelian two roles, <strong>Reader</strong> and <strong>Cost Management Reader</strong>. Neither can create, change or delete anything.</p>
+  <table>
+    <tbody>
+      <tr><th scope="row">It reads</th><td>Each item’s name, type, group, location and tags, whether it is attached, and what it cost over the last 30 days.</td></tr>
+      <tr><th scope="row">It can’t open</th><td>Your files, database contents, passwords, keys or secrets.</td></tr>
+      <tr><th scope="row">It keeps</th><td>Which subscription you connected. The list and costs are read fresh from Azure each time.</td></tr>
+      <tr><th scope="row">To stop it</th><td>Remove the two roles in Azure. Access ends straight away.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="end">
+  <h2>What’s idle in yours?</h2>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button>
+  <p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#follow">How it works</a><a href="#demo">Demo</a><a href="#access">Access</a><a href="../../index.html">All studies</a></nav></footer>
+<script src="scenario.js"></script>
+<script src="disk.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

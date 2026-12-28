@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Red Sea</title>
+<meta name="claude:search" content="Website concept for Invelian, a read-only Azure cost assistant. A manta ray glides over sunlit water, reads six sample items as you scroll, then becomes the agent in a guided chat and map demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ysabeau:wght@300..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<canvas id="sea" aria-hidden="true"></canvas><canvas id="ray" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="logo" href="#top"><svg class="rayglyph" viewBox="-100 -84 200 200" width="38" height="38" aria-hidden="true"><path fill="currentColor"/></svg>Invelian</a>
+  <nav><a href="#pass">What it sees</a><a href="#demo">Demo</a><a href="#access">Access</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <h1>Looks over everything.<br>Touches nothing.</h1>
+  <div class="say">
+    <p>Invelian passes over your Azure subscription, reads what each item costs, and marks the ones nobody uses.</p>
+    <p class="cta"><a class="btn" href="#demo">Try the demo</a><a href="#access">What it can read</a></p>
+  </div>
+</section>
+
+<section class="pass" id="pass">
+  <div class="stick">
+    <div class="note"><h2>One pass, six items.</h2><p>Yellow marks the items that look unused. This is a sample subscription.</p></div>
+    <ul id="bed"></ul>
+    <dl id="tally"><div><dt>Items read</dt><dd id="t-n">0 of 6</dd></div><div><dt>Cost a month</dt><dd id="t-c">EGP 0</dd></div><div class="y"><dt>Looks unused</dt><dd id="t-w">EGP 0</dd></div></dl>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <h2>Then ask about what it found.</h2>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><svg class="rayglyph" viewBox="-100 -84 200 200" width="36" height="36" aria-hidden="true"><path fill="currentColor"/></svg>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side">
+      <p class="where"><strong>Acme Production</strong> on Azure<small>Sample data. Read only.</small></p>
+      <div data-map class="map"><div data-agent class="agent"><svg class="rayglyph" viewBox="-104 -64 208 188" width="84" height="76" aria-hidden="true"><path fill="currentColor"/></svg></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="access" id="access">
+  <h2>Two roles, both read-only.</h2>
+  <div class="roles">
+    <div><h3>Reader</h3><p>Shows Invelian what exists: each item’s name, type, group, location and tags, and whether anything is attached to it.</p></div>
+    <div><h3>Cost Management Reader</h3><p>Shows Invelian what each item cost over the last 30 days.</p></div>
+  </div>
+  <ul>
+    <li>Neither role can create, change or delete anything in Azure.</li>
+    <li>Invelian can’t open your files, database contents, passwords, keys or secrets.</li>
+    <li>It remembers which subscription you connected. It reads the list and costs fresh each time.</li>
+    <li>Remove the two roles in Azure and its access ends straight away.</li>
+  </ul>
+</section>
+
+<section class="end">
+  <h2>Let it take a look.</h2>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button>
+  <p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#pass">What it sees</a><a href="#demo">Demo</a><a href="#access">Access</a><a href="../../index.html">All studies</a></nav></footer>
+<button data-pause class="pause" type="button"></button>
+<script src="scenario.js"></script>
+<script src="sea.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

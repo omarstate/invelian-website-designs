@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Cross Seal</title>
+<meta name="claude:search" content="Website concept for Invelian, where AI agents deploy your app to your own Azure account and you approve each step. One stamp across three form sheets approves a launch. Covers what gets built, what it costs, what it may touch, launch day, four plans that were sent back and a demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@600..900&family=Sofia+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<header class="top">
+  <a class="logo" href="#top"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="20" cy="20" r="17.500" stroke-width="3"/><circle cx="20" cy="20" r="11.500" stroke-width="1.500"/></g><path d="M15 0v40M27 0v40" stroke="var(--felt)" stroke-width="2.500"/></svg>Invelian</a>
+  <nav><a href="#sheets">The plan</a><a href="#slip">Launch day</a><a href="#demo">Demo</a><a href="#status">What’s ready</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="copy">
+    <h1>Nothing goes live without your stamp.</h1>
+    <p>Connect a GitHub repository. Six AI agents work out what your app needs in Azure, what it will cost and what they’ll touch. Then they put it on your desk and wait.</p>
+    <p class="cta"><button class="btn" id="press" type="button">Stamp plan 1</button><a href="#sheets">Read it first</a></p>
+    <p class="hint" id="hero-note" role="status">Eight parts, EGP 4,885 a month, for a sample app.</p>
+  </div>
+  <div class="desk" id="desk"><div class="stack" id="hero-stack" aria-hidden="true"></div></div>
+</section>
+
+<section class="sheets" id="sheets">
+  <div class="head"><h2>Your whole launch on three sheets.</h2><p>The Plan agent fills in the white one, the Cost agent the yellow and the Safety agent the pink. Your seal lands across all three at once, so nobody can swap a sheet after you’ve signed.</p></div>
+  <div class="stack fan" id="fan"></div>
+</section>
+
+<section class="change" id="change">
+  <div class="ctext">
+    <h2>Change one sheet and the seal breaks.</h2>
+    <p>Your approval covers this exact plan. The Release agent checks it again just before building, and if anything is different, it stops.</p>
+    <div class="tries" role="group" aria-label="Change the plan">
+      <button type="button" data-try="two">Add the cart cache</button>
+      <button type="button" data-try="drift">Someone edits the database in Azure</button>
+      <button type="button" data-try="wide">Let it touch another app too</button>
+    </div>
+    <p class="verdict" id="verdict" role="status"></p>
+    <button class="btn" id="again" type="button" hidden></button>
+  </div>
+  <div class="desk"><div class="stack" id="try-stack" aria-hidden="true"></div></div>
+</section>
+
+<section class="slip" id="slip">
+  <div class="head"><h2>From GitHub to live in 54 minutes.</h2><p>Launch day at Nawwara, a fictional online grocery in Cairo. The agents did most of it. The violet rows are the ones only Salma could do.</p></div>
+  <table>
+    <thead><tr><th scope="col">Time</th><th scope="col">What happens</th><th scope="col">Who does it</th></tr></thead>
+    <tbody id="steps"></tbody>
+  </table>
+</section>
+
+<section class="back" id="back">
+  <div class="head"><h2>Sent back before anyone stamped it.</h2><p>Four other apps where an agent or a rule stopped the first plan. Each one came back corrected.</p></div>
+  <ul id="returns"></ul>
+</section>
+
+<section class="demo" id="demo">
+  <h2>Put your own approval on it.</h2>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="20" cy="20" r="17.500" stroke-width="3"/><circle cx="20" cy="20" r="11.500" stroke-width="1.500"/></g></svg>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side"><p class="where"><strong>nawwara/shop</strong><span>Sample data. Nothing is really deployed.</span></p><div data-map class="map"></div></div>
+  </div>
+</section>
+
+<section class="limits">
+  <h2>A stamp isn’t a blank cheque.</h2>
+  <ul>
+    <li><b>24 hours</b><span>An approval runs out if nobody uses it.</span></li>
+    <li><b>One group</b><span>The agents can only build in the resource group on the pink sheet, and only for an hour.</span></li>
+    <li><b>Deletes</b><span>If a plan deletes anything, a stamp isn’t enough. You also type the item’s name.</span></li>
+    <li><b>The last version</b><span>If the health check fails, customers stay on the version that works, and the Watch agent explains why.</span></li>
+  </ul>
+</section>
+
+<section class="status" id="status">
+  <h2>What’s been stamped so far.</h2>
+  <div id="status-list"></div>
+</section>
+
+<section class="end">
+  <div class="box"><p>Your stamp goes here.</p></div>
+  <div><h2>What would you like to launch?</h2><p>Connect a repository and read the plan. It costs nothing to look, and nothing gets built until the seal is on it.</p><button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p></div>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#sheets">The plan</a><a href="#change">The seal</a><a href="#demo">Demo</a><a href="../index.html">All studies</a></nav><button data-pause type="button"></button></footer>
+<script src="scenario.js"></script>
+<script src="stamp.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

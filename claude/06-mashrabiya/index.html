@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Mashrabiya</title>
+<meta name="claude:search" content="Website concept for Invelian, where AI agents deploy your app to your own Azure account and you approve each step. A turned-wood window assembles from six tested blocks. Pick an app to see its plan. Covers six agents, what they can see, launch day and a demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&family=Hanken+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<main id="top">
+<section class="hero">
+  <div class="lit" aria-hidden="true"><canvas id="ray1"></canvas><canvas id="ray2"></canvas></div>
+  <div class="wall" aria-hidden="true"><canvas id="window"></canvas></div>
+  <header class="top">
+    <a class="logo" href="#top"><svg viewBox="0 0 34 34" width="36" height="36" aria-hidden="true" fill="currentColor"><circle cx="17" cy="17" r="6"/><circle cx="17" cy="3.500" r="3"/><circle cx="17" cy="30.500" r="3"/><circle cx="3.500" cy="17" r="3"/><circle cx="30.500" cy="17" r="3"/><path d="M15.500 4h3v26h-3zM4 15.500h26v3H4z"/></svg>Invelian</a>
+    <nav><a href="#build">Pick an app</a><a href="#blocks">The six blocks</a><a href="#agents">Agents</a><a href="#demo">Demo</a></nav>
+  </header>
+  <div class="copy">
+    <h1>Your app, built from parts that already fit.</h1>
+    <p>Connect a GitHub repository. Invelian’s agents work out what your app needs, put it together from six tested blocks and take it live in your own Azure account.</p>
+    <p class="cta"><a class="btn" href="#build">Pick an app</a><a href="#demo">Try the demo</a></p>
+    <p class="hint">You see the whole plan and its price, and nothing is built until you approve it.</p>
+  </div>
+</section>
+
+<section class="build" id="build">
+  <div class="btext">
+    <h2>What are you deploying?</h2>
+    <div class="tabs" role="group" aria-label="Framework" id="tabs"></div>
+    <p class="repo" id="repo"></p>
+    <ul id="found"></ul>
+    <p class="moment" id="moment"></p>
+    <p class="sum" id="sum" role="status"></p>
+  </div>
+  <div class="panel" id="panel"><canvas aria-hidden="true"></canvas><div id="plaques"></div></div>
+</section>
+
+<section class="blocks" id="blocks">
+  <div class="head"><h2>Six blocks. No carving.</h2><p>The Plan agent can choose blocks and connect them. It can’t invent a new one, change what’s locked, or run a command.</p></div>
+  <ol id="six"></ol>
+  <p class="seventh"><b>And if your app needs a seventh?</b> The Plan agent says so and stops. It won’t force your app into a shape that’s nearly right.</p>
+</section>
+
+<section class="makers" id="agents">
+  <div class="head"><h2>Six pairs of hands.</h2><p>In the old workshops, one person turned the wood, another fitted it and another checked it. The agents split a launch the same way.</p></div>
+  <ol id="crew"></ol>
+</section>
+
+<section class="private" id="private">
+  <canvas id="sides" role="img" aria-label="The same wooden lattice from two sides. From inside, daylight shows through every opening. From the street, every opening is dark."></canvas>
+  <div class="cols">
+    <h2>You see out. Nobody sees in.</h2>
+    <div><h3>What the agents can see</h3><p>Your code, so they can plan for it. The names, types and costs of what’s in your Azure account. Logs and health checks, once your app is live.</p></div>
+    <div><h3>What they can’t</h3><p>The orders inside your database. The files in your storage. The values of your passwords and keys. And they can’t build anything until you approve it.</p></div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="head"><h2>Put a whole shop together.</h2><p>Nawwara is a fictional online grocery in Cairo. Deploy its app, or pick any piece to ask what it’s for.</p></div>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><svg viewBox="0 0 34 34" width="32" height="32" aria-hidden="true" fill="currentColor"><circle cx="17" cy="17" r="6"/><circle cx="17" cy="3.500" r="3"/><circle cx="17" cy="30.500" r="3"/><circle cx="3.500" cy="17" r="3"/><circle cx="30.500" cy="17" r="3"/><path d="M15.500 4h3v26h-3zM4 15.500h26v3H4z"/></svg>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side"><p class="where"><strong>nawwara/shop</strong><span>Sample data. Nothing is really deployed.</span></p><div data-map class="map"></div></div>
+  </div>
+</section>
+
+<section class="day" id="day">
+  <div class="head"><h2>Fitted in an afternoon.</h2><p>Nawwara’s first launch, piece by piece.</p></div>
+  <ol id="steps"></ol>
+</section>
+
+<section class="status" id="status">
+  <h2>How much of it is up.</h2>
+  <div id="status-list"></div>
+</section>
+
+<section class="end">
+  <div><h2>Bring the code. We have the wood.</h2>
+  <p>Connect a repository and see which blocks it needs, what they cost and what the agents would ask you.</p>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p></div>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#build">Pick an app</a><a href="#blocks">The six blocks</a><a href="#agents">Agents</a><a href="#demo">Demo</a><a href="../index.html">All studies</a></nav><button data-pause type="button"></button></footer>
+<script src="scenario.js"></script>
+<script src="lathe.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

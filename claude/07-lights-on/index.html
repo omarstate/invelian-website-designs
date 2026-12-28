@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Lights On</title>
+<meta name="claude:search" content="Website concept for Invelian, where AI agents deploy your app to your own Azure account and you approve each step. A Cairo apartment block goes dark while a deployed app stays lit. Covers a night shift by the agents, alerts, a test copy schedule and a demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rakkas&family=Work+Sans:wght@400..700&family=Noto+Kufi+Arabic:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<header class="top">
+  <a class="logo" href="#top"><svg viewBox="0 0 30 34" width="30" height="34" aria-hidden="true"><path d="M1 1h28v32H1z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 6h8v10H5z" fill="#eaffb0"/><path d="M17 6h8v10h-8zM5 20h8v10H5zM17 20h8v10h-8z" fill="none" stroke="currentColor" stroke-width="1.500"/></svg>Invelian</a>
+  <nav><a href="#shift">Night shift</a><a href="#wake">Alerts</a><a href="#demo">Demo</a><a href="#status">What’s ready</a></nav>
+</header>
+
+<main id="top">
+<section class="block" id="block">
+  <canvas id="city" role="img" aria-label="A brick apartment block in Cairo at night. Each of eleven signed windows is one part of the sample app."></canvas>
+  <div class="meter" id="meter">
+    <div class="case" aria-hidden="true"><div class="drum" id="drum"></div><div class="slot"><i id="disc"></i></div></div>
+    <p><b id="clock"></b><span id="spent"></span></p>
+  </div>
+  <div class="ch"><div>
+    <h1>Your app stays up. You don’t have to.</h1>
+    <p>Push your code, and Invelian’s agents put it live in your own Azure account. Then they take the night shift.</p>
+    <p class="cta"><a class="btn" href="#demo">Deploy the sample app</a><a href="#shift">See a night shift</a></p>
+  </div></div>
+  <div class="ch"><div>
+    <h2>Half past midnight. People are going to bed.</h2>
+    <p>The windows with signs belong to Nawwara, a fictional online grocery in Cairo. The agents deployed its app this afternoon, and each window is one part of it.</p>
+  </div></div>
+  <div class="ch"><div>
+    <h2>At 3 a.m., the only lights on are yours.</h2>
+    <p>People order groceries late, so the shop, its database and its emails keep running. The Watch agent checks them every minute.</p>
+  </div></div>
+  <div class="ch"><div>
+    <h2>Three could wait.</h2>
+    <p>The Plan agent marked these as useful later. Switch them off and see what you’d launch with.</p>
+    <div id="switches"></div>
+    <p class="sum" id="sum" role="status"></p>
+  </div></div>
+</section>
+
+<section class="shift" id="shift">
+  <div class="head"><h2>What the agents did while you slept.</h2><p>Nawwara’s first night, Sunday 27 December. Salma’s phone stayed silent.</p></div>
+  <ol id="night"></ol>
+</section>
+
+<section class="week" id="week">
+  <div class="head"><h2>The test copy runs 168 hours a week. Your team needs 60.</h2><p>One row for each day, one window for each hour. The Cost agent spots this and suggests a schedule. You approve it, like everything else.</p></div>
+  <div class="switch" role="group" aria-label="Test copy schedule"><button type="button" data-w="all" aria-pressed="true">On all week</button><button type="button" data-w="day" aria-pressed="false">On when you’re testing</button></div>
+  <div id="grid"></div>
+  <p class="price" id="cost" role="status"></p>
+</section>
+
+<section class="wake" id="wake">
+  <div class="wtext">
+    <h2>The Watch agent wakes you when customers can’t order.</h2>
+    <p>Everything else can wait for breakfast.</p>
+    <table>
+      <thead><tr><th scope="col">Now, at any hour</th><th scope="col">At 9 a.m.</th></tr></thead>
+      <tbody>
+        <tr><td>The shop is down</td><td>Yesterday cost more than usual</td></tr>
+        <tr><td>Orders are failing</td><td>A release failed its check, and customers never saw it</td></tr>
+        <tr><td>The database is nearly full</td><td>A certificate expires in 20 days</td></tr>
+      </tbody>
+    </table>
+    <p class="fine">Alerts on WhatsApp and Slack are planned. These messages are samples.</p>
+  </div>
+  <div class="phone">
+    <p class="t">Friday 09:00</p>
+    <div class="msg"><b>Release 12 didn’t go live.</b><p>It ran out of memory in its first minute, so I kept customers on release 11. Nobody noticed.</p><p>I have two fixes ready: load 50 products at a time, or add memory for EGP 95 a month. Do you want to read them?</p></div>
+    <div class="msg ar" lang="ar" dir="rtl"><b>لم يُنشر الإصدار ١٢.</b><p>نفدت ذاكرته في الدقيقة الأولى، فأبقيت العملاء على الإصدار ١١. ولديّ حلّان جاهزان لمراجعتك.</p></div>
+    <p class="t">Friday 10:20</p>
+    <div class="msg"><b>Release 13 is live.</b><p>It loads 50 products at a time, as you approved. All three health checks passed.</p></div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <h2>Move a new tenant in.</h2>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><span class="lamp" aria-hidden="true"></span>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side"><p class="where"><strong>nawwara/shop</strong><span>Sample data. Nothing is really deployed.</span></p><div data-map class="map"></div></div>
+  </div>
+</section>
+
+<section class="status" id="status">
+  <h2>Which floors are finished.</h2>
+  <div id="floors"></div>
+</section>
+
+<section class="end">
+  <h2>Go live today. Sleep tonight.</h2>
+  <p>Connect a GitHub repository. The agents plan it and price it, and nothing is built until you approve.</p>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#shift">Night shift</a><a href="#wake">Alerts</a><a href="#demo">Demo</a><a href="../index.html">All studies</a></nav><button data-pause type="button"></button></footer>
+<script src="scenario.js"></script>
+<script src="city.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

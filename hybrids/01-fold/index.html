@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Fold</title>
+<meta name="claude:search" content="Website concept for Invelian, where AI agents deploy your app to your own Azure account and you approve each step. A folded paper ray between English and Arabic. Covers a bilingual deploy demo, six agents, one plan in both languages, the launch message and a glossary.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<header class="top">
+  <nav><a href="#demo">Demo</a><a href="#agents">Agents</a><a href="#bill">A plan</a><a href="#words">Words</a></nav>
+  <a class="logo" href="#top"><svg viewBox="-18 -26 36 52" width="20" height="29" aria-hidden="true"><path d="M0-25-11-9V9L0 25z" fill="#fff"/><path d="M0-25 11-9V9L0 25z" fill="#9db3f5"/></svg>Invelian</a>
+  <nav lang="ar" dir="rtl" aria-label="العربية"><a href="#demo">التجربة</a><a href="#agents">الوكلاء</a><a href="#bill">الخطة</a><a href="#words">الكلمات</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas data-fold="hero" aria-hidden="true"></canvas>
+  <div class="en"><h1>Tell it what to deploy.</h1><p>Ask in English or Arabic. Invelian’s agents read your GitHub repository, plan it, price it and take it live once you approve.</p><a class="btn" href="#demo" data-go="en">Try the demo</a></div>
+  <div class="ar" lang="ar" dir="rtl"><p class="h1">قل له ماذا تنشر.</p><p>اطلب بالعربية أو الإنجليزية. يقرأ وكلاء Invelian مستودعك في GitHub، ويضعون الخطة والتكلفة، ثم ينشرون تطبيقك بعد موافقتك.</p><a class="btn" href="#demo" data-go="ar">جرّب العرض</a></div>
+  <button data-pause class="pause" type="button"></button>
+</section>
+
+<section class="demo" id="demo">
+  <div class="head"><h2 id="dh"></h2><div class="lang" role="group" aria-label="Demo language"><button type="button" data-lang="en">English</button><button type="button" data-lang="ar" lang="ar">العربية</button></div></div>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><canvas data-fold="agent" width="120" height="120" aria-hidden="true"></canvas><span>Invelian<small id="state"></small></span></p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side"><p class="where"><strong>nawwara/shop</strong><small id="note"></small></p><div data-map class="map"></div></div>
+  </div>
+</section>
+
+<section class="states">
+  <figure><canvas data-fold="shut" aria-hidden="true"></canvas><figcaption><h2>Folded, it’s waiting for your yes.</h2><p lang="ar" dir="rtl">مطوي: ينتظر موافقتك.</p></figcaption></figure>
+  <figure><canvas data-fold="open" aria-hidden="true"></canvas><figcaption><h2>Open, it’s working.</h2><p lang="ar" dir="rtl">مفتوح: يعمل على تطبيقك.</p></figcaption></figure>
+</section>
+
+<section class="words crewed" id="agents">
+  <div class="pair"><h2>Six agents who speak both.</h2><h2 lang="ar" dir="rtl">ستة وكلاء يتحدثون اللغتين.</h2></div>
+  <ul id="crew" class="gl"></ul>
+</section>
+
+<section class="bill" id="bill">
+  <div class="pair"><h2>One plan in both languages.</h2><h2 lang="ar" dir="rtl">خطة واحدة باللغتين.</h2></div>
+  <ul id="ledger"></ul>
+  <div class="pair fine"><p>Sample plan for Nawwara, a fictional online grocery in Cairo, in Egyptian pounds a month. A folded corner marks a part that can wait until after launch.</p><p lang="ar" dir="rtl">خطة تجريبية لشركة «نوّارة»، وهي متجر بقالة خيالي على الإنترنت في القاهرة، بالجنيه المصري شهريًا. الزاوية المطوية تعني أن الجزء يمكن تأجيله إلى ما بعد الإطلاق.</p></div>
+</section>
+
+<section class="note" id="note-week">
+  <div class="pair"><h2>The message when it’s live.</h2><h2 lang="ar" dir="rtl">الرسالة عند الإطلاق.</h2></div>
+  <div class="letter">
+    <div><p class="to">Salma, your shop is live.</p>
+      <p><b>shop.nawwara.example</b> opened at 2:56 p.m., 25 minutes after you approved plan 1. All three health checks passed.</p>
+      <p>Eight parts are running in your own Azure account, for about EGP 4,885 a month.</p>
+      <p>Tonight the Watch agent will check it every minute. You’ll only hear from it if customers can’t order.</p></div>
+    <div lang="ar" dir="rtl"><p class="to">سلمى، متجرك يعمل الآن.</p>
+      <p>افتُتح <b><bdi>shop.nawwara.example</bdi></b> الساعة ٢:٥٦ مساءً، بعد ٢٥ دقيقة من موافقتك على الخطة ١. ونجحت فحوص الحالة الثلاثة.</p>
+      <p>تعمل ثمانية أجزاء في حسابك على Azure، بتكلفة تقارب ٤٬٨٨٥ ج.م شهريًا.</p>
+      <p>سيفحصه وكيل المراقبة كل دقيقة الليلة، ولن يراسلك إلا إذا تعذّر على العملاء الطلب.</p></div>
+  </div>
+  <div class="pair fine"><p>This is how the WhatsApp message could read. It isn’t built yet.</p><p lang="ar" dir="rtl">هكذا يمكن أن تبدو رسالة WhatsApp. لم تُنفّذ بعد.</p></div>
+</section>
+
+<section class="words" id="words">
+  <div class="pair"><h2>The words you’ll meet.</h2><h2 lang="ar" dir="rtl">كلمات ستقابلها.</h2></div>
+  <ul id="gloss" class="gl"></ul>
+</section>
+
+<section class="access" id="access">
+  <div class="pair">
+    <div><h2>They work. You decide.</h2><ul>
+      <li>Before you approve, the agents can only read.</li>
+      <li>After you approve, they build what the plan says, in one resource group, for one hour.</li>
+      <li>They never see the values of your passwords and keys, or the rows in your database.</li>
+      <li>Your app runs in your own Azure account. It stays up if you leave Invelian.</li></ul></div>
+    <div lang="ar" dir="rtl"><h2>هم يعملون، وأنت تقرر.</h2><ul>
+      <li>قبل موافقتك، يستطيع الوكلاء القراءة فقط.</li>
+      <li>بعد موافقتك، ينفذون ما في الخطة، في مجموعة موارد واحدة، ولمدة ساعة.</li>
+      <li>لا يرون قيم كلمات المرور والمفاتيح، ولا محتوى قاعدة بياناتك.</li>
+      <li>يعمل تطبيقك في حسابك على Azure، ويستمر إذا تركت Invelian.</li></ul></div>
+  </div>
+</section>
+
+<section class="status" id="status">
+  <div class="pair"><h2>What’s open, and what’s still folded.</h2><h2 lang="ar" dir="rtl">ما هو متاح، وما لم يكتمل بعد.</h2></div>
+  <div id="sheets"></div>
+</section>
+
+<section class="end">
+  <canvas data-fold="end" aria-hidden="true"></canvas>
+  <div class="pair"><div><h2>Bring your repository.</h2><button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p></div>
+  <div lang="ar" dir="rtl"><h2>أحضر مستودعك.</h2><button class="btn" data-signin type="button">تسجيل الدخول بحساب Microsoft</button><p data-signin-note hidden role="status">هذا نموذج تصميم، لذلك تسجيل الدخول غير مفعّل.</p></div></div>
+</section>
+</main>
+<footer><span>For startups in Egypt without a cloud team</span><a href="../../claude/index.html">All studies</a><span lang="ar" dir="rtl">للشركات الناشئة في مصر التي ليس لديها فريق سحابي</span></footer>
+<script src="scenario.js"></script>
+<script src="fold.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

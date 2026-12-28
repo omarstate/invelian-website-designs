@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Fold</title>
+<meta name="claude:search" content="Bilingual English and Arabic website concept for Invelian, a read-only Azure cost assistant. A folded paper crystal opens into a manta ray on Egyptian blue. Includes a mirrored bill and a chat and map demo that switches to right-to-left.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<header class="top">
+  <nav><a href="#demo">Demo</a><a href="#bill">The bill</a><a href="#access">Access</a></nav>
+  <a class="logo" href="#top"><svg viewBox="-18 -26 36 52" width="20" height="29" aria-hidden="true"><path d="M0-25-11-9V9L0 25z" fill="#fff"/><path d="M0-25 11-9V9L0 25z" fill="#9db3f5"/></svg>Invelian</a>
+  <nav lang="ar" dir="rtl" aria-label="العربية"><a href="#demo">التجربة</a><a href="#bill">الفاتورة</a><a href="#access">الصلاحيات</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas data-fold="hero" aria-hidden="true"></canvas>
+  <div class="en"><h1>Ask what your cloud costs.</h1><p>Invelian reads your Azure subscription and answers in English or Arabic. It can’t change anything.</p><a class="btn" href="#demo" data-go="en">Try the demo</a></div>
+  <div class="ar" lang="ar" dir="rtl"><p class="h1">اسأل كم تكلّفك سحابتك.</p><p>يقرأ Invelian اشتراكك في Azure ويجيبك بالعربية أو الإنجليزية، ولا يمكنه تغيير أي شيء.</p><a class="btn" href="#demo" data-go="ar">جرّب العرض</a></div>
+  <button data-pause class="pause" type="button"></button>
+</section>
+
+<section class="demo" id="demo">
+  <div class="head"><h2 id="dh"></h2><div class="lang" role="group" aria-label="Demo language"><button type="button" data-lang="en">English</button><button type="button" data-lang="ar" lang="ar">العربية</button></div></div>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><canvas data-fold="agent" width="120" height="120" aria-hidden="true"></canvas><span>Invelian<small id="state"></small></span></p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side"><p class="where"><strong>Acme Production</strong><small id="note"></small></p><div data-map class="map"></div></div>
+  </div>
+</section>
+
+<section class="states">
+  <figure><canvas data-fold="shut" aria-hidden="true"></canvas><figcaption><h2>Folded, it’s waiting.</h2><p lang="ar" dir="rtl">مطوي: ينتظر سؤالك.</p></figcaption></figure>
+  <figure><canvas data-fold="open" aria-hidden="true"></canvas><figcaption><h2>Open, it’s reading.</h2><p lang="ar" dir="rtl">مفتوح: يقرأ اشتراكك.</p></figcaption></figure>
+</section>
+
+<section class="bill" id="bill">
+  <div class="pair"><h2>One bill in both languages.</h2><h2 lang="ar" dir="rtl">فاتورة واحدة باللغتين.</h2></div>
+  <ul id="ledger"></ul>
+  <div class="pair fine"><p>A sample subscription, in Egyptian pounds a month. A folded corner marks an item that looks unused.</p><p lang="ar" dir="rtl">اشتراك تجريبي، بالجنيه المصري شهريًا. الزاوية المطوية تعني أن العنصر يبدو غير مستخدم.</p></div>
+</section>
+
+<section class="access" id="access">
+  <div class="pair">
+    <div><h2>It reads. You decide.</h2><ul>
+      <li>You give Invelian two read-only Azure roles, <strong>Reader</strong> and <strong>Cost Management Reader</strong>.</li>
+      <li>Neither can create, change or delete anything.</li>
+      <li>It can’t open your files, database contents, passwords, keys or secrets.</li>
+      <li>Remove the two roles in Azure and its access ends straight away.</li></ul></div>
+    <div lang="ar" dir="rtl"><h2>هو يقرأ، وأنت تقرر.</h2><ul>
+      <li>تمنح Invelian دورين للقراءة فقط في Azure، وهما <strong dir="ltr">Reader</strong> و<strong dir="ltr">Cost Management Reader</strong>.</li>
+      <li>لا يمكن لأي منهما إنشاء أي شيء أو تغييره أو حذفه.</li>
+      <li>لا يمكنه فتح ملفاتك أو محتوى قواعد بياناتك أو كلمات المرور أو المفاتيح أو الأسرار.</li>
+      <li>أزل الدورين من Azure، وينتهي وصوله فورًا.</li></ul></div>
+  </div>
+</section>
+
+<section class="end">
+  <canvas data-fold="end" aria-hidden="true"></canvas>
+  <div class="pair"><div><h2>Connect your subscription.</h2><button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p></div>
+  <div lang="ar" dir="rtl"><h2>اربط اشتراكك.</h2><button class="btn" data-signin type="button">تسجيل الدخول بحساب Microsoft</button><p data-signin-note hidden role="status">هذا نموذج تصميم، لذلك تسجيل الدخول غير مفعّل.</p></div></div>
+</section>
+</main>
+<footer><span>For startups in Egypt without a cloud team</span><a href="../../../claude/index.html">All studies</a><span lang="ar" dir="rtl">للشركات الناشئة في مصر التي ليس لديها فريق سحابي</span></footer>
+<script src="scenario.js"></script>
+<script src="fold.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

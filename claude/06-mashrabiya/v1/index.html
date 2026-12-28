@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Mashrabiya</title>
+<meta name="claude:search" content="Website concept for Invelian about turning a GitHub repository into an Azure plan. A turned-wood lattice window assembles piece by piece and throws its light across the wall. Pick a framework to see which tested blocks it needs, what they cost and what Invelian can and can't see. Includes a guided chat and map demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&family=Hanken+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<main id="top">
+<section class="hero">
+  <div class="lit" aria-hidden="true"><canvas id="ray1"></canvas><canvas id="ray2"></canvas></div>
+  <div class="wall" aria-hidden="true"><canvas id="window"></canvas></div>
+  <header class="top">
+    <a class="logo" href="#top"><svg viewBox="0 0 34 34" width="36" height="36" aria-hidden="true" fill="currentColor"><circle cx="17" cy="17" r="6"/><circle cx="17" cy="3.500" r="3"/><circle cx="17" cy="30.500" r="3"/><circle cx="3.500" cy="17" r="3"/><circle cx="30.500" cy="17" r="3"/><path d="M15.500 4h3v26h-3zM4 15.500h26v3H4z"/></svg>Invelian</a>
+    <nav><a href="#build">Pick a stack</a><a href="#blocks">The six blocks</a><a href="#demo">Demo</a><a href="#status">What works</a></nav>
+  </header>
+  <div class="copy">
+    <h1>Your app, built from parts that already fit.</h1>
+    <p>Invelian reads your GitHub repository and plans what it needs in Azure, using six blocks that have been tested together. You see the whole plan and its price before anything is built.</p>
+    <p class="cta"><a class="btn" href="#build">Pick a stack</a><a href="#demo">Try the demo</a></p>
+    <p class="hint">This part is planned. Today Invelian reads your Azure bill and finds waste.</p>
+  </div>
+</section>
+
+<section class="build" id="build">
+  <div class="btext">
+    <h2>What’s your app made with?</h2>
+    <div class="tabs" role="group" aria-label="Framework" id="tabs"></div>
+    <p class="repo" id="repo"></p>
+    <ul id="found"></ul>
+    <p class="sum" id="sum" role="status"></p>
+  </div>
+  <div class="panel" id="panel"><canvas aria-hidden="true"></canvas><div id="plaques"></div></div>
+</section>
+
+<section class="blocks" id="blocks">
+  <div class="head"><h2>Six blocks. No carving.</h2><p>The AI can choose blocks and connect them. It can’t invent a new one, change what’s locked, or run a command.</p></div>
+  <ol id="six"></ol>
+  <p class="seventh"><b>And if your app needs a seventh?</b> Invelian says so and stops. It won’t force your app into a shape that’s nearly right.</p>
+</section>
+
+<section class="private" id="private">
+  <canvas id="sides" role="img" aria-label="The same wooden lattice from two sides. From inside, daylight shows through every opening. From the street, every opening is dark."></canvas>
+  <div class="cols">
+    <h2>You see out. Nobody sees in.</h2>
+    <div><h3>What Invelian can see</h3><p>That a database exists, what type it is, where it is and what it costs. Whether a disk is attached. The names and tags you gave things.</p></div>
+    <div><h3>What it can’t</h3><p>The orders inside your database. The files in your storage. Passwords, keys and secrets. Azure enforces this through the two read-only roles you grant.</p></div>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <div class="head"><h2>Ask what a piece is for.</h2><p>Nawwara is a fictional online grocery in Cairo. Its orders API is about to get a new release.</p></div>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><svg viewBox="0 0 34 34" width="32" height="32" aria-hidden="true" fill="currentColor"><circle cx="17" cy="17" r="6"/><circle cx="17" cy="3.500" r="3"/><circle cx="17" cy="30.500" r="3"/><circle cx="3.500" cy="17" r="3"/><circle cx="30.500" cy="17" r="3"/><path d="M15.500 4h3v26h-3zM4 15.500h26v3H4z"/></svg>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side"><p class="where"><strong>Nawwara Production</strong><span>Sample data. Read only.</span></p><div data-map class="map"></div></div>
+  </div>
+</section>
+
+<section class="status" id="status">
+  <h2>How much of it is up.</h2>
+  <div id="status-list"></div>
+</section>
+
+<section class="end">
+  <div><h2>Start by looking out.</h2>
+  <p>Connect one Azure subscription, read-only. See every item in it, what it cost over the last 30 days, and which ones nobody uses.</p>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p></div>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#build">Pick a stack</a><a href="#blocks">The six blocks</a><a href="#demo">Demo</a><a href="../../index.html">All studies</a></nav><button data-pause type="button"></button></footer>
+<script src="scenario.js"></script>
+<script src="lathe.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

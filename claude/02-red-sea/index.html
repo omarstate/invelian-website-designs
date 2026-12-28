@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Red Sea</title>
+<meta name="claude:search" content="Website concept for Invelian, where AI agents deploy your app to your own Azure account and you approve each step. A manta ray swims over the parts of an app it is about to deploy. Covers the plan, six agents, how far their access goes, launch day and a demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ysabeau:wght@300..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<canvas id="sea" aria-hidden="true"></canvas><canvas id="ray" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="logo" href="#top"><svg class="rayglyph" viewBox="-100 -84 200 200" width="38" height="38" aria-hidden="true"><path fill="currentColor"/></svg>Invelian</a>
+  <nav><a href="#pass">The plan</a><a href="#agents">Agents</a><a href="#deep">Limits</a><a href="#demo">Demo</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <h1>Reads your code.<br>Waits for your yes.</h1>
+  <div class="say">
+    <p>Invelian’s agents go through your GitHub repository, plan what it needs in Azure and take it live. Nothing is built until you approve the plan.</p>
+    <p class="cta"><a class="btn" href="#demo">Try the demo</a><a href="#pass">See a plan</a></p>
+  </div>
+</section>
+
+<section class="pass" id="pass">
+  <div class="stick">
+    <div class="note"><h2>One pass, eleven parts.</h2><p>A fictional grocery’s app. Yellow marks what can wait.</p></div>
+    <ul id="bed"></ul>
+    <dl id="tally"><div><dt>Parts planned</dt><dd id="t-n">0 of 11</dd></div><div><dt>Cost a month</dt><dd id="t-c">EGP 0</dd></div><div class="y"><dt>Can wait</dt><dd id="t-w">EGP 0</dd></div></dl>
+  </div>
+</section>
+
+<section class="shoal" id="agents">
+  <h2>Six of them swim ahead of you.</h2>
+  <ol id="crew"></ol>
+</section>
+
+<section class="deep" id="deep">
+  <h2>They go this deep, and no deeper.</h2>
+  <ol class="levels">
+    <li><h3>Before you approve</h3><p>They read your code, and the names, types and costs of what’s already in your Azure account.</p></li>
+    <li><h3>After you approve</h3><p>They build what the plan says, in one resource group. The permission ends after an hour.</p></li>
+    <li><h3>After launch</h3><p>They read logs and health checks. If something needs fixing, you get a new plan to approve.</p></li>
+  </ol>
+  <p class="line"><span>No agent goes below this line</span></p>
+  <div class="below">
+    <ul><li>The orders in your database</li><li>The values of passwords and keys</li><li>Anything outside the plan</li></ul>
+    <p>Azure holds this line, not a promise from us. The agents fill in a form, and fixed code checks it and does the building. No agent can run a command or give itself more access.</p>
+  </div>
+</section>
+
+<section class="demo" id="demo">
+  <h2>Send them through a sample app.</h2>
+  <div class="app" id="app">
+    <div class="talk">
+      <p class="who"><svg class="rayglyph" viewBox="-100 -84 200 200" width="36" height="36" aria-hidden="true"><path fill="currentColor"/></svg>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div class="side">
+      <p class="where"><strong>nawwara/shop</strong> to Azure<small>Sample data. Nothing is really deployed.</small></p>
+      <div data-map class="map"><div data-agent class="agent"><svg class="rayglyph" viewBox="-104 -64 208 188" width="84" height="76" aria-hidden="true"><path fill="currentColor"/></svg></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="access day" id="access">
+  <h2>Launch day at Nawwara.</h2>
+  <ol>
+    <li><time>14:02</time><p><b>Salma connects the repository.</b> The Code agent reads 214 files. It finds a Next.js site, a Node 22 API and an email job, and asks for two missing settings.</p><small>Code agent</small></li>
+    <li><time>14:10</time><p><b>The first plan breaks a rule.</b> The database was open to the internet. The Safety agent explains it, the plan is corrected and all 14 rules pass.</p><small>Safety agent</small></li>
+    <li><time>14:31</time><p><b>Salma approves plan 1.</b> Eight parts, EGP 4,885 a month, in Nawwara’s own Azure account. Building starts a minute later.</p><small>Salma</small></li>
+    <li><time>14:56</time><p><b>The shop is live.</b> Three of three health checks pass, and the first order arrives at 15:20.</p><small>Release agent</small></li>
+    <li><time>21:05</time><p><b>The evening rush.</b> Orders reach 40 a minute. Azure adds two copies of the API, inside the limit Salma approved.</p><small>Watch agent</small></li>
+  </ol>
+  <p class="none"><span>Changes made without Salma’s approval</span><b>None</b></p>
+</section>
+
+<section class="status" id="status">
+  <h2>What’s ready, and what’s still far down.</h2>
+  <div id="status-list"></div>
+</section>
+
+<section class="end">
+  <h2>Point them at your code.</h2>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button>
+  <p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#pass">The plan</a><a href="#agents">Agents</a><a href="#deep">Limits</a><a href="#demo">Demo</a><a href="../index.html">All studies</a></nav></footer>
+<button data-pause class="pause" type="button"></button>
+<script src="scenario.js"></script>
+<script src="sea.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

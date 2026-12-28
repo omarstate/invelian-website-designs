@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Release Disk</title>
+<meta name="claude:search" content="Website concept for Invelian, where AI agents deploy your app to your own Azure account and you approve each step. A machined metal disk stands for one release. Covers how a release is built, checked and kept, twelve sample releases, four other apps, proposed prices and a demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<canvas id="disk" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="logo" href="#top"><i class="coin" aria-hidden="true"></i>Invelian</a>
+  <nav><a href="#follow">How it works</a><a href="#year">Releases</a><a href="#demo">Demo</a><a href="#plans">Prices</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div>
+    <h1>Every release, kept whole.</h1>
+    <p>Push to GitHub. Invelian’s agents plan the release, price it, check it and take it live in your own Azure account. The version before it stays ready, so going back is one approval away.</p>
+    <a class="btn" href="#demo">Try the demo</a>
+  </div>
+  <p class="foot">Release 11 of a sample app. Drag to spin it. <button data-pause type="button"></button></p>
+</section>
+
+<section class="follow" id="follow">
+  <div class="stage" aria-hidden="true">
+    <div class="mark m0"><span>commit 1c9f7b2</span></div>
+    <div class="mark m1"><i></i><span>3 of 3 checks</span></div>
+    <div class="mark m2"><span>Release 10 is still here</span></div>
+  </div>
+  <ol>
+    <li><h2>Built</h2><p>The Code agent reads what changed, and the Plan agent works out what Azure needs for it. You approve the plan, then the release is built from that exact commit.</p><p class="fact"><b>Loyalty points, release 11</b><span>4 files changed, no new parts, no extra cost</span></p></li>
+    <li><h2>Checked</h2><p>The new version starts next to the old one, where customers can’t see it. The Release agent waits for its health checks before sending anyone over.</p><p class="fact"><b>Opens, reads the database, takes a test order</b><span>All three passed in 48 seconds</span></p></li>
+    <li><h2>Kept</h2><p>The version it replaced isn’t thrown away. If something goes wrong later, the Watch agent explains the likely cause and gets the way back ready for you.</p><p class="fact"><b>Back to release 10 in about a minute</b><span>Only after you approve it</span></p></li>
+  </ol>
+</section>
+
+<section class="demo" id="demo">
+  <div class="head"><h2>Make release 1.</h2><p>Nawwara is a fictional online grocery in Cairo. Deploy its app, approve the plan and watch eight parts go live. The disk spins while the agents work.</p></div>
+  <div class="app" id="app">
+    <div class="bar"><strong>nawwara/shop</strong><span>to Azure</span><small>Sample data. Nothing is really deployed.</small></div>
+    <div class="talk">
+      <p class="who"><i class="coin" id="reel"></i>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div data-map class="map"></div>
+  </div>
+</section>
+
+<section class="rules" id="rules">
+  <h2>Four other apps, weighed before launch.</h2>
+  <ul id="coins"></ul>
+</section>
+
+<section class="year" id="year">
+  <div id="stack" role="img" aria-label="Twelve disks stacked, one for each release in the first month. The twelfth is tilted because it failed its health check."></div>
+  <div class="yt">
+    <h2>Twelve releases in Nawwara’s first month.</h2>
+    <ol id="log"></ol>
+    <p class="r12"><b>Release 12 never went live.</b> It ran out of memory in its first minute and failed its check, so customers stayed on release 11. The Watch agent had two fixes ready five minutes later.</p>
+  </div>
+</section>
+
+<section class="hands" id="agents">
+  <h2>Six agents work on every release.</h2>
+  <ul id="crew"></ul>
+</section>
+
+<section class="plans" id="plans">
+  <div class="head"><h2>What it costs to have a cloud team.</h2><p>These prices are a proposal. The founders are testing them with Egyptian startups. You pay Azure separately, straight from your own account.</p></div>
+  <table>
+    <thead><tr><th scope="col">Plan</th><th scope="col">Azure accounts</th><th scope="col">What you get</th><th scope="col">A month</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Free</th><td>1</td><td>The agents read one repository, plan it and price it</td><td>EGP 0</td></tr>
+      <tr class="fit"><th scope="row">Starter</th><td>1</td><td>They deploy it too, and keep watch after launch</td><td>EGP 1,500</td></tr>
+      <tr><th scope="row">Growth</th><td>Up to 3</td><td>More agent work, and alerts on WhatsApp</td><td>EGP 4,500</td></tr>
+      <tr><th scope="row">Pro</th><td>Up to 10</td><td>A data protection pack and priority support</td><td>EGP 12,000</td></tr>
+    </tbody>
+  </table>
+  <p class="advice"><b>For Nawwara, that’s Starter.</b> It pays Invelian EGP&nbsp;1,500 and Azure about EGP&nbsp;4,885. Together that’s EGP&nbsp;6,385 a month for a shop that’s live, watched and backed up.</p>
+</section>
+
+<section class="access" id="access">
+  <h2>Your account, your code, your keys.</h2>
+  <p class="lead">Everything runs in your own Azure account. If you stop using Invelian, your app stays up and the files that built it are yours.</p>
+  <table>
+    <tbody>
+      <tr><th scope="row">Before you approve</th><td>The agents can read your repository and list what’s in your Azure account. They can’t change either.</td></tr>
+      <tr><th scope="row">After you approve</th><td>Fixed code builds what the plan says, in one resource group. The permission ends after an hour.</td></tr>
+      <tr><th scope="row">Never</th><td>They don’t see the values of your passwords and keys, or the rows in your database.</td></tr>
+      <tr><th scope="row">To stop it</th><td>Remove Invelian’s access in Azure and GitHub. Your app keeps running.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="status" id="status">
+  <h2>What’s been made, and what’s still a drawing.</h2>
+  <div id="status-list"></div>
+</section>
+
+<section class="end">
+  <h2>What’s in your next release?</h2>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button>
+  <p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#follow">How it works</a><a href="#year">Releases</a><a href="#demo">Demo</a><a href="#plans">Prices</a><a href="#access">Access</a><a href="#status">What’s ready</a><a href="../index.html">All studies</a></nav></footer>
+<script src="scenario.js"></script>
+<script src="disk.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

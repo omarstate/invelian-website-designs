@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Refraction</title>
+<meta name="claude:search" content="Website concept for Invelian, where AI agents deploy your app to your own Azure account and you approve each step. A glass prism splits one GitHub repository into the eleven Azure parts it needs. Covers the plan, six agents, four other apps, launch day and a demo that deploys a sample shop.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght,SHRP@200..600,0..100&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+
+<header class="top">
+  <a class="logo" href="#top"><svg viewBox="0 0 20 32" width="17" height="27" aria-hidden="true"><path d="M10 0 20 13v3L10 32 0 16v-3z" fill="currentColor" opacity=".35"/><path d="M10 0 13 14 10 32 5 14z" fill="currentColor"/></svg>Invelian</a>
+  <nav><a href="#parts">The parts</a><a href="#agents">Agents</a><a href="#demo">Demo</a><a href="#status">What’s ready</a></nav>
+  <a class="btn small" href="#demo">Try the demo</a>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Introduction">
+  <svg id="light" aria-hidden="true"></svg>
+  <canvas id="prism" aria-hidden="true"></canvas>
+  <div class="copy">
+    <h1>One push.<br>A whole cloud.</h1>
+    <p>Connect a GitHub repository. Invelian’s agents read your code, plan the Azure parts it needs, price them and take it live. You approve before anything is built.</p>
+    <a class="btn" href="#demo">Try the demo</a>
+  </div>
+  <p class="beam-label"><strong>nawwara/shop</strong> one repository</p>
+  <ul id="bands" aria-label="The parts the sample app needs"></ul>
+  <div class="foot"><span>Sample app. Bands are drawn to scale.</span><button data-pause type="button"></button></div>
+</section>
+
+<section class="bill" id="parts">
+  <div class="head">
+    <h2>Eight parts to launch. Three can wait.</h2>
+    <p>The Plan agent found a reason in the code for each part. The striped ones help later, so you can launch for <strong>EGP 4,885 a month</strong> and add the other EGP 1,590 when you need them.</p>
+  </div>
+  <div class="views" role="group" aria-label="Split the plan"><button type="button" data-view="item" aria-pressed="true">By part</button><button type="button" data-view="job" aria-pressed="false">By job</button><button type="button" data-view="when" aria-pressed="false">Now or later</button></div>
+  <div id="strip" role="group" aria-label="Choose a part"></div>
+  <div id="tags" aria-live="polite"></div>
+  <div class="tablewrap"><table>
+    <thead><tr><th scope="col">Part</th><th scope="col">Why it’s in the plan</th><th scope="col">What it does</th><th scope="col">When</th><th scope="col" class="num">Cost a month</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+  <p class="who-is">Sample plan for Nawwara, a fictional online grocery in Cairo.</p>
+</section>
+
+<section class="crewed" id="agents">
+  <div class="head">
+    <h2>Six agents, one job each.</h2>
+    <p>They hand the work along in this order. Each one has a limit it can’t cross, and the last word is always yours.</p>
+  </div>
+  <ol id="crew"></ol>
+</section>
+
+<section class="apps" id="apps">
+  <div class="head">
+    <h2>Different code, different colours.</h2>
+    <p>Four more apps through the same agents. Each strip is drawn to the same scale, so a longer one costs more.</p>
+  </div>
+  <ul id="mixes"></ul>
+</section>
+
+<section class="demo" id="demo">
+  <div class="head">
+    <h2>Deploy the sample app.</h2>
+    <p>Pick “Deploy my app from GitHub” and approve the plan. A line of light follows the agents from part to part.</p>
+  </div>
+  <div class="app" id="app">
+    <div class="bar"><strong>nawwara/shop</strong><span>to Azure</span><small>Sample data. Nothing is really deployed.</small></div>
+    <div class="talk">
+      <p class="who"><svg viewBox="0 0 20 32" width="18" height="29" aria-hidden="true"><path class="f1" d="M10 0 0 13v3l5-2z"/><path class="f2" d="M10 0 5 14l8 0z"/><path class="f3" d="M10 0 20 13v3l-7-2z"/><path class="f4" d="M0 16 10 32 5 14z"/><path class="f5" d="M5 14 10 32l3-18z"/><path class="f6" d="M20 16 10 32l3-18z"/></svg>Invelian</p>
+      <div data-prompts class="prompts"></div>
+      <div data-thread class="thread"></div>
+    </div>
+    <div data-map class="map"><svg class="ray" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="" vector-effect="non-scaling-stroke"/></svg></div>
+  </div>
+</section>
+
+<section class="sum">
+  <h2>Every price shows its arithmetic.</h2>
+  <div class="eq" role="img" aria-label="2 copies times EGP 575 each equals EGP 1,150 a month">
+    <div><b>2</b><span>copies of the orders API, so one can fail</span></div><i>×</i>
+    <div><b>575</b><span>EGP a month for each copy</span></div><i>=</i>
+    <div class="res"><b>1,150</b><span>EGP a month, from Azure’s price list</span></div>
+  </div>
+  <div class="cant">
+    <p>The agents stop and ask you three things.</p>
+    <ul><li>The values of your passwords and keys</li><li>How much you want to spend each month</li><li>Whether to go ahead</li></ul>
+  </div>
+</section>
+
+<section class="access" id="access">
+  <h2>From repository to live in 54 minutes.</h2>
+  <p class="lead">Nawwara’s first launch, on Sunday 27 December. Salma, its co-founder, spent about ten minutes of it at her desk.</p>
+  <ol class="steps">
+    <li><b>14:02 Connect</b><span>Salma picks a repository and a branch.</span></li>
+    <li><b>14:03 Read</b><span>The Code agent goes through 214 files and asks for two missing settings.</span></li>
+    <li><b>14:08 Plan</b><span>Eight parts, EGP 4,885 a month. One of 14 rules fails, and the plan is corrected.</span></li>
+    <li><b>14:31 Approve</b><span>Salma reads plan 1 and approves it. Nothing has been built until now.</span></li>
+    <li><b>14:56 Live</b><span>Three of three health checks pass, and customers can order.</span></li>
+  </ol>
+  <p class="lead small">Everything runs in Nawwara’s own Azure account. If Nawwara stops using Invelian, the shop stays up.</p>
+</section>
+
+<section class="status" id="status">
+  <h2>How much of this is ready.</h2>
+  <div id="status-list"></div>
+</section>
+
+<section class="end">
+  <h2>What will yours split into?</h2>
+  <div><button class="btn" data-signin type="button">Sign in with Microsoft</button><a href="#demo">Try the demo first</a><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p></div>
+</section>
+</main>
+<footer><span>Invelian</span><nav><a href="#parts">The parts</a><a href="#agents">Agents</a><a href="#demo">Demo</a><a href="#access">Access</a><a href="#status">What’s ready</a><a href="../index.html">All studies</a></nav><span>For startups in Egypt without a cloud team</span></footer>
+<script src="scenario.js"></script>
+<script src="prism.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
