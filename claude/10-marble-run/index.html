@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Marble Run</title>
+<meta name="claude:search" content="Website concept for Invelian, where AI agents deploy your app to your own Azure account and you approve each step. The page is one long marble run with real physics. Each marble is a commit, each machine is an agent, and marbles pile up at a gate until you press Approve.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400..700&family=Onest:wght@400..700&display=swap">
+<link rel="stylesheet" href="kit.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<canvas id="run" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="logo" href="#top"><svg viewBox="0 0 34 34" width="32" height="32" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#ff4a1c"/><path d="M4 22C12 26 22 6 31 12" stroke="#ffd84a" stroke-width="7" fill="none"/><circle cx="12" cy="10" r="3.5" fill="#fff"/></svg>Invelian</a>
+  <nav><a href="#code">The run</a><a href="#you">Your gate</a><a href="#demo">Demo</a><a href="#status">What’s ready</a></nav>
+</header>
+
+<main id="top">
+<div id="course">
+<section class="st pad first" data-rig="hopper"><div class="txt">
+  <h1>Push once. Watch it roll all the way to live.</h1>
+  <p>Every marble is a commit. Invelian’s AI agents plan it, price it, check it and deploy it to your own Azure account. It stops once, for you.</p>
+  <p class="cta"><button class="btn" id="push" type="button">Push a commit and follow it</button><a href="#demo">Try the demo</a></p>
+</div><div class="rig"></div></section>
+
+<section class="st pad flip" id="code" data-rig="code"><div class="txt">
+  <h2>The Code agent sorts out what you built.</h2>
+  <p>It reads 214 files and finds a website, an API, a database, photo uploads and an email job. Every find is linked to the line of code it came from.</p>
+  <p class="cant">Can’t change your code</p>
+</div><div class="rig"></div></section>
+
+<section class="st pad" data-rig="plan"><div class="txt">
+  <h2>The Plan agent picks up eight parts.</h2>
+  <p>Each bucket is a tested block that runs in Azure. Three more could help later, so they stay off the wheel until you need them.</p>
+  <p class="cant">Can’t invent a part</p>
+</div><div class="rig"></div></section>
+
+<section class="st pad flip" data-rig="cost"><div class="txt">
+  <h2>The Cost agent rings up the total.</h2>
+  <p>Every part has a price from Azure’s own price list. You see the monthly figure before anything exists, and you can ask for a smaller one.</p>
+  <p class="cant">Can’t make up a price</p>
+</div><div class="rig"></div></section>
+
+<section class="st pad" data-rig="safety"><div class="txt">
+  <h2>Fourteen pegs, fourteen rules.</h2>
+  <p>The rules are fixed code. A plan that breaks one drops into the tray, gets fixed, and starts again at the first peg. The Safety agent explains what went wrong.</p>
+  <p class="cant">Can’t skip a rule</p>
+</div><div class="rig"></div></section>
+
+<section class="st pad flip you" id="you" data-rig="gate"><div class="txt">
+  <h2>Then everything stops, and it’s your turn.</h2>
+  <p id="gate-p">These plans are waiting. No agent can open this gate, and no timer will.</p>
+  <button class="btn big" id="approve" type="button">Approve</button>
+  <p class="count" id="count" role="status"></p>
+</div><div class="rig"></div></section>
+
+<section class="st pad" id="release" data-rig="release"><div class="txt">
+  <h2 id="rel-h">Nothing here yet.</h2>
+  <p id="rel-p">You haven’t approved anything, so the Release agent hasn’t moved. Go back up and open the gate.</p>
+  <p class="cant">Can’t start without you</p>
+</div><div class="rig"></div></section>
+</div>
+
+<section class="month pad" id="month">
+  <div class="head"><h2>A month of pushes.</h2><p>Nawwara, a fictional online grocery in Cairo, shipped eleven releases in its first four weeks. The twelfth failed its health check, so customers stayed on the one before.</p></div>
+  <ol id="marbles"></ol>
+  <div class="crack"><h3>What happened to number twelve</h3><dl id="incident"></dl><p>The new search loaded every product at once and ran out of memory. The Watch agent wrote two fixes and left the choice to Salma: load 50 products at a time, or add memory for EGP&nbsp;95 a month.</p></div>
+</section>
+
+<section class="demo pad" id="demo">
+  <h2>Now drop in your own.</h2>
+  <div class="app" id="app">
+    <div class="talk"><p class="who">Invelian</p><div data-prompts class="prompts"></div><div data-thread class="thread"></div></div>
+    <div class="side"><p class="where"><strong>nawwara/shop</strong><span>Sample data. Nothing is really deployed.</span></p><div data-map class="map"></div></div>
+  </div>
+</section>
+
+<section class="status pad" id="status">
+  <h2>How much of the run is built.</h2>
+  <div id="track"></div>
+</section>
+
+<section class="end pad">
+  <h2>Let it roll.</h2>
+  <div><p>Connect a GitHub repository. The agents do the rolling, and the gate stays shut until you open it.</p>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p></div>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#code">The run</a><a href="#demo">Demo</a><a href="../index.html">All studies</a></nav><button data-pause type="button"></button></footer>
+<script src="scenario.js"></script>
+<script src="run.js"></script>
+<script src="page.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invelian Koshary</title>
+<meta name="claude:search" content="Website concept for Invelian in blue and white. A 3D porcelain bowl holds the eight layers a deploy goes through, from your request to the agent that keeps watch. In the demo you send a sample app through every layer and approve it yourself.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Karla:wght@400..800&display=swap">
+<link rel="stylesheet" href="kit.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#demo">Skip to the demo</a>
+<header class="top">
+  <a class="logo" href="#top"><svg viewBox="0 0 40 34" width="38" height="32" aria-hidden="true"><path d="M2 15h36c0 8-5 15-12 17H14C7 30 2 23 2 15z" fill="#fff"/><path d="M6 20h28" stroke="#2450ea" stroke-width="2.500"/><path d="M6 12c2-7 8-10 14-10s12 3 14 10z" fill="#8db6ff"/><path d="M12 9c2-3 5-3 6 0M21 7c2-3 5-2 6 1" stroke="#07155f" stroke-width="2.400" fill="none" stroke-linecap="round"/></svg>Invelian</a>
+  <nav><a href="#layers">The layers</a><a href="#who">Who decides</a><a href="#demo">Demo</a><a href="#ready">What’s ready</a></nav>
+</header>
+
+<main id="top">
+<section class="counter" id="counter">
+  <div class="stage" id="stage"><canvas id="bowl" role="img" aria-label="A blue and white porcelain bowl filled with eight layers: small spheres, code files, blocks, coins, ticks, one large approval seal, crates and rings."></canvas><div id="labels"></div></div>
+  <div class="ch hero"><div>
+    <h1>Eight layers from your code to live.</h1>
+    <p>Invelian’s AI agents deploy your GitHub app to your own Azure account. It works like koshary. Every layer has a job, the order matters, and one of the layers is you.</p>
+    <p class="cta"><a class="btn" href="#demo">Fill the bowl</a><a href="#layers">See the layers</a></p>
+  </div></div>
+  <div class="layers" id="layers"><div class="pin">
+    <h2>Read it from the bottom up.</h2>
+    <p>The bowl is your own Azure account. Each layer hands its work to the one above, and nothing can skip ahead.</p>
+  </div></div>
+  <div class="ch run" id="demo"><div class="panel" id="panel">
+    <ol class="rail" id="rail" aria-label="Layers"></ol>
+    <div class="card" id="card"></div>
+  </div></div>
+</section>
+
+<section class="decide pad" id="who">
+  <div class="head"><h2>Agents suggest. Code checks. You decide.</h2><p>The AI never touches your cloud directly. It writes a plan. Only fixed code can build it, and only after you’ve said yes.</p></div>
+  <div class="cut">
+    <ol id="slice" aria-label="The layers, from the top of the bowl to the bottom"></ol>
+    <ul id="roles"></ul>
+  </div>
+</section>
+
+<section class="wrong pad" id="wrong">
+  <div class="head"><h2>A problem stops at its layer.</h2><p>Each of these can happen on a normal day. Run one and watch where it stops.</p></div>
+  <ul id="stops"></ul>
+</section>
+
+<section class="ready pad" id="ready">
+  <div class="head"><h2>What’s in the bowl today.</h2><p>The bowl itself works. The layers inside it are planned, and we’re building them from the bottom up.</p></div>
+  <dl id="built"></dl>
+  <h3>Proposed prices, a month</h3>
+  <dl class="prices">
+    <div><dt>Free<small>The agents read one repository, plan it and price it</small></dt><dd>EGP 0</dd></div>
+    <div><dt>Starter<small>They deploy it too, and keep watch after launch</small></dt><dd>EGP 1,500</dd></div>
+    <div><dt>Growth<small>Up to 3 Azure accounts, with alerts on WhatsApp</small></dt><dd>EGP 4,500</dd></div>
+    <div><dt>Pro<small>Up to 10 accounts, data protection pack, priority support</small></dt><dd>EGP 12,000</dd></div>
+  </dl>
+  <p class="fine">Your Azure bill is separate, and it goes to your own account.</p>
+</section>
+
+<section class="end pad">
+  <h2>Bring your own bowl.</h2>
+  <div><p>Connect your Azure account, read-only. Pick a repository, and you’ll have a plan and a price to read before anything is built.</p>
+  <button class="btn" data-signin type="button">Sign in with Microsoft</button><p data-signin-note hidden role="status">This is a design study, so sign-in isn’t connected.</p></div>
+</section>
+</main>
+<footer><span>Invelian, for startups in Egypt without a cloud team</span><nav><a href="#layers">The layers</a><a href="#demo">Demo</a><a href="../index.html">All studies</a></nav><button data-pause type="button"></button></footer>
+<script src="scenario.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="bowl.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
